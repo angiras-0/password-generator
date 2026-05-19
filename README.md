@@ -1,5 +1,5 @@
 # 🔑 Random Password Generator
-## [🔗 Live Site]()
+## [🔗 Live Site](https://password-generator-agr.netlify.app/)
 
 Need a quick, secure password? This site generates two completely random, 15-character passwords with just one click. 
 
