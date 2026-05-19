@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./src/style.css">
+  <title>password-generator</title>
+</head>
+
+<body class="bg-[#1F2937] font-karla min-h-dvh">
+  <div id="container">
+    <header class="max-w-91 h-20 mx-auto md:ml-13 mt-28.75">
+      <h1 class="leading-10"><span class="text-white font-extrabold text-[40px]">Generate a</span><span
+          class="text-[#4ADF86] font-extrabold text-[40px]"> random password</span></h1>
+      <p class="text-[#D5D4D8] text-xl max-w-93">Never use an insecure password again.</p>
+    </header>
+    <main class="mx-auto md:ml-13 mt-25 max-w-91">
+      <button id="generate" class="text-white bg-[#10B981] pl-3.75 pr-4.25 py-2.25 font-medium text-xl rounded-md active:translate-y-0.5 hover:cursor-pointer">Generate
+        passwords</button>
+      <hr class="w-111.5 border-[#2F3E53] border-t-2 my-19.25">
+      <section class="flex">
+        <div id="slot1" class="bg-[#273549] min-w-45 sm:min-w-52.75 h-9.75 text-[#55F991] flex justify-center items-center font-medium">
+        </div>
+        <div id="slot2" class="bg-[#273549] min-w-45 sm:min-w-52.75 h-9.75 text-[#55F991] flex justify-center items-center ml-7 font-medium">
+        </div>
+      </section>
+    </main>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
